@@ -90,7 +90,9 @@
   .top-hint .hand{font-size:12px;line-height:1}
 
   /* ---------------- layout ---------------- */
-  .layout{display:grid;gap:14px;grid-template-areas:"brief" "map" "rooms"}
+  .layout{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);grid-template-areas:"brief" "map" "rooms"}
+  .brief,.map-col,.rooms,.map-card{min-width:0}
+  .map{overflow:hidden}
   @media (min-width:960px){
     .layout{
       grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
